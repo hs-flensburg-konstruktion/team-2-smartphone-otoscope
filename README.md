@@ -11,7 +11,7 @@ Der [bisherige Projektstand](docs/projektstand.md) dokumentiert die Bauteile, di
 
 ## Dokumentation
 
-- [Anforderungstabelle](docs/anforderungen/requirements.md) sowie die [erste Anforderungsliste](docs/anforderungen/Anforderungsliste_Otoskop_Gruppe_2.docx) und die [aktualisierte Anforderungsliste](docs/anforderungen/Aktu.Anforderungsliste.docx) als Word-Dateien
+- [Zusammengeführte Anforderungsliste](docs/anforderungen/requirements.md)
 - [Funktionsstruktur](docs/Funktionsstruktur.docx)
 - [Entwicklungsdokumentation](docs/entwicklungsdokumentation.md)
 
