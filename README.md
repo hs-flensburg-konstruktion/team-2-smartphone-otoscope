@@ -1,23 +1,18 @@
-# Smartphone-Otoskop – Team 2
+# Smartphone Otoscope — Team 2
 
-Studienprojekt im Modul Konstruktion 3 an der Hochschule Flensburg. Das Team entwickelt ein kompaktes Smartphone-Otoskop und vergleicht zwei Konstruktionskonzepte.
+A Design Engineering 3 project at Flensburg University of Applied Sciences. Team 2 is developing a compact smartphone otoscope and comparing two design concepts.
 
-## Konstruktion und Projektstand
+## Design concepts and project status
 
-- **Konzept 1** verwendet ein kompaktes Kopfsystem mit integriertem Biegeschutz und fester Klemmung.
-- **Konzept 2** besteht aus einem modularen Aufbau mit separatem Handgriff und Adapterhülse. Der erste 3D-Drucktest zeigte Anpassungsbedarf bei Maßen und Passungen.
+- **Concept 1** uses a compact head assembly with integrated bend protection and a fixed clamp.
+- **Concept 2** uses a modular design with a separate handle and adapter sleeve. The first 3D print revealed dimensions and fits that need adjustment.
 
-Der [bisherige Projektstand](docs/projektstand.md) dokumentiert die Bauteile, die Beschaffung, die ersten Druckversuche und die technischen Zeichnungen.
+The [project status](docs/project-status.md) covers the components, procurement, and early print trials.
 
-## Dokumentation
+## Documentation
 
-- [Zusammengeführte Anforderungsliste](docs/requirements/requirements.md)
-- [Funktionsstruktur](docs/Funktionsstruktur.docx)
-- [Entwicklungsdokumentation](docs/entwicklungsdokumentation.md)
+- [Consolidated requirements](docs/requirements/requirements.md)
+- [Functional structure](docs/functional-structure.docx)
+- [Development log](docs/development-log.md)
 
-## Abbildungen
-
-- Handyhalterung als [PNG](images/phone-holder/Handyhalter.png) und [BMP](images/phone-holder/Handyhalter.bmp) sowie der [Einschub als PNG](images/phone-holder/Handyhalter%20Einschub.png)
-- Otoskop-Kopf als [PNG](images/otoscope-head/Otoskop%20Kopf.png) und [JPG](images/otoscope-head/Otoskop%20Kopf.jpg)
-
-Die Projektdateien stammen aus dem [Team-2-Ordner im bisherigen Repository](https://github.com/hs-flensburg-konstruktion/Digital-Dermatoscope/tree/b2f476c8e27a9fd537a6ae9b47c2fcabc2ba772f/Smartphone-Otoskop-%28Team-2%29).
+The project files originated in the [Team 2 folder in the previous repository](https://github.com/hs-flensburg-konstruktion/Digital-Dermatoscope/tree/b2f476c8e27a9fd537a6ae9b47c2fcabc2ba772f/Smartphone-Otoskop-%28Team-2%29).
