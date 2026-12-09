@@ -14,5 +14,6 @@ The [project status](docs/project-status.md) covers the components, procurement,
 - [Consolidated requirements](docs/requirements/requirements.md)
 - [Functional structure](docs/functional-structure.docx)
 - [Development log](docs/development-log.md)
+- [Archive of earlier project files](archive/README.md)
 
 The project files originated in the [Team 2 folder in the previous repository](https://github.com/hs-flensburg-konstruktion/Digital-Dermatoscope/tree/b2f476c8e27a9fd537a6ae9b47c2fcabc2ba772f/Smartphone-Otoskop-%28Team-2%29).
