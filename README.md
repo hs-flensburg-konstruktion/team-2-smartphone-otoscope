@@ -2,6 +2,21 @@
 
 A Design Engineering 3 project at Flensburg University of Applied Sciences. Team 2 is developing a compact smartphone otoscope and comparing two design concepts.
 
+## Repository structure
+
+```text
+.
+├── archive/                   Earlier project files
+│   ├── earlier-requirements/  Previous requirements lists
+│   ├── german-originals/      Original German documents
+│   ├── source_files/          Archive location for source files
+│   └── technical-drawings/    Earlier drawings of the head and phone holder
+├── docs/                      Project status, development log, and reference documents
+│   └── requirements/          Consolidated requirements
+└── source_files/              CAD source files and exports
+    └── camera_model/          Fusion 360 models and STEP exports
+```
+
 ## Design concepts and project status
 
 - **Concept 1** uses a compact head assembly with integrated bend protection and a fixed clamp.
