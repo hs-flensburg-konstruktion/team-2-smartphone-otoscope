@@ -58,7 +58,7 @@ Der CAD-Prototyp V13 modelliert eine offene Kassette mit **Ø 75 × 34 mm** und 
 
 ## Grundlagen
 
-- Prioritäten und Grenzwerte stammen vorrangig aus der [aktualisierten Anforderungsliste](Aktu.Anforderungsliste.docx). Die dort festgelegte USB-Versorgung und -Datenübertragung ersetzen den früheren Ansatz mit Bluetooth und fünf Stunden Akkulaufzeit. **20 € als Wunsch** ersetzt die frühere Budgetforderung von **12 €**. PETG und PLA sind die aktuellen Materialoptionen. [Erste Anforderungsliste](Anforderungsliste_Otoskop_Gruppe_2.docx)
+- Prioritäten und Grenzwerte stammen vorrangig aus der jüngeren der beiden früheren Word-Anforderungslisten. Die dort festgelegte USB-Versorgung und -Datenübertragung ersetzen den früheren Ansatz mit Bluetooth und fünf Stunden Akkulaufzeit. **20 € als Wunsch** ersetzt die frühere Budgetforderung von **12 €**. PETG und PLA sind die aktuellen Materialoptionen.
 - Die Funktionsstruktur ergänzt Bildspeicherung, Vergrößerung, Beleuchtungssteuerung und den Beleuchtungswert. [Funktionsstruktur](../Funktionsstruktur.docx)
 - Die Maße und Wickellagen der Griffvariante stammen aus der anschließenden Konstruktionsabstimmung. Der Projektstand dokumentiert die vorherigen Konzepte, Bauteile und Druckversuche. [Projektstand](../projektstand.md)
 - Gestaltungsreferenz für die Smartphoneaufnahme. [Bike Phone Mount](https://vedanshblog.netlify.app/bike-phone-mount/)
