@@ -11,13 +11,13 @@ Der [bisherige Projektstand](docs/projektstand.md) dokumentiert die Bauteile, di
 
 ## Dokumentation
 
-- [Zusammengeführte Anforderungsliste](docs/anforderungen/requirements.md)
+- [Zusammengeführte Anforderungsliste](docs/requirements/requirements.md)
 - [Funktionsstruktur](docs/Funktionsstruktur.docx)
 - [Entwicklungsdokumentation](docs/entwicklungsdokumentation.md)
 
 ## Abbildungen
 
-- Handyhalterung als [PNG](bilder/handyhalterung/Handyhalter.png) und [BMP](bilder/handyhalterung/Handyhalter.bmp) sowie der [Einschub als PNG](bilder/handyhalterung/Handyhalter%20Einschub.png)
-- Otoskop-Kopf als [PNG](bilder/otoskop-kopf/Otoskop%20Kopf.png) und [JPG](bilder/otoskop-kopf/Otoskop%20Kopf.jpg)
+- Handyhalterung als [PNG](images/phone-holder/Handyhalter.png) und [BMP](images/phone-holder/Handyhalter.bmp) sowie der [Einschub als PNG](images/phone-holder/Handyhalter%20Einschub.png)
+- Otoskop-Kopf als [PNG](images/otoscope-head/Otoskop%20Kopf.png) und [JPG](images/otoscope-head/Otoskop%20Kopf.jpg)
 
 Die Projektdateien stammen aus dem [Team-2-Ordner im bisherigen Repository](https://github.com/hs-flensburg-konstruktion/Digital-Dermatoscope/tree/b2f476c8e27a9fd537a6ae9b47c2fcabc2ba772f/Smartphone-Otoskop-%28Team-2%29).
