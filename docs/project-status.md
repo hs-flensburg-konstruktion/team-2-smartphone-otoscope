@@ -1,84 +1,90 @@
-# Smartphone Otoscope — Project Status and Development Log
+# Smartphone-Otoskop – Projektstatus und Entwicklungslog
 
-Team 2 is developing a compact smartphone otoscope and comparing two approaches to its housing, handling, and assembly. The project is documented in the [consolidated requirements](requirements/requirements.md) and [functional structure](functional-structure.docx).
+Team 2 entwickelt ein kompaktes Smartphone-Otoskop. [Anforderungsliste](requirements/requirements.md) · [Funktionsstruktur](functional-structure.docx)
 
-## Design concepts
+## Konzepte
 
-- **Concept 1** uses a compact head assembly with integrated bend protection and a fixed clamp. It consists of a head housing, a cable guide, a camera head, and a retainer. The compact layout protects the cable from kinking at the point where it exits the head.
-- **Concept 2** uses a modular design with a handle and a separate adapter sleeve. It consists of a speculum, a head housing, a handle, a camera insert, a pin, and a camera head. The head housing separates completely from the handpiece for ergonomic handling and flexible assembly.
+- **Konzept 1** hat einen kompakten Kopf mit fester Klemmung, Kabelführung und Knickschutz.
+- **Konzept 2** hat einen abnehmbaren Kopf mit separatem Griff, Adapterhülse und Kameraeinsatz.
 
-## Components and procurement
+## Bauteile und Beschaffung
 
-| Concept | Parts designed in CAD and produced by 3D printing |
+| Konzept | Teile für den 3D-Druck |
 |---|---|
-| 1 | Head, cable guide, and retainer |
-| 2 | Speculum, head housing, handle, and camera insert |
+| 1 | Kopf, Kabelführung, Sicherung |
+| 2 | Ohrtrichter, Kopfgehäuse, Griff, Kameraeinsatz |
 
-Purchased components include an [endoscope camera module with USB cable](https://www.amazon.de/dp/B07R6PPGQY), [GUCK disposable ear specula](https://www.doccheckshop.de/p/100167-3-einweg-ohrtrichter-guck/), and [standard disposable specula](https://www.doccheckshop.de/p/103157-0-einmal-trichter/).
+Beschafft wurden eine USB-Endoskopkamera und zwei Typen Einweg-Ohrtrichter. [Kamera](https://www.amazon.de/dp/B07R6PPGQY) · [GUCK](https://www.doccheckshop.de/p/100167-3-einweg-ohrtrichter-guck/) · [Standard](https://www.doccheckshop.de/p/103157-0-einmal-trichter/)
 
-## Weekly development log
+## Beiträge im Repository
 
-These Tuesday entries were reconstructed from the Design Engineering 3 lecture schedule and the team's project records.
+- [ju111an](https://github.com/ju111an) hat die Anforderungen gebündelt und Projektstatus, README und Archiv gepflegt. [Anforderungen](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/b8988373a231c8c2a0199b94244d3e3e11dd1e83) · [Projektstatus](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/dde6052cb0a1c43476d134af1a5074b6753d5dd5) · [README](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/6da1b42dc5b42af33a5ca25145af4c4c8e702f14) · [Archiv](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/54426af436975f28c9326948f99279af588df40b)
+- [PaulderPaul](https://github.com/PaulderPaul) hat die Fusion- und STEP-Dateien des Kameramodells und die V1-Baugruppe hochgeladen. [Fusion](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/2c90b27b5fad505b0b67c992251a72e7e3aad3eb) · [STEP](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/d75c72ec85e9a136d3771d1b75a22c834ef130f1) · [V1](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/bee0604c6f08b8ce125d469af070b469a3083a54)
+- [PaulderPaul](https://github.com/PaulderPaul) hat die Dateien für Stückliste und Montageanleitung angelegt. [Stückliste](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/4f8e021890c75b1fb94fb7f5bc355e2bef03fbde) · [Montageanleitung](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/770379d88a4d511bc9aa54ca0516a7278b95aee9)
 
-### 8 December 2026 — Repository and documentation
+## Wochenlog
 
-- Moved the project files into Team 2’s repository. On 9 December, `ju111an` translated the current documentation and functional structure into English and indexed the earlier requirements, drawings, and German originals in the archive. [Project README](../README.md) · [Archive](../archive/README.md)
-- Consolidated the mandatory requirements, design preferences, and open checks in one Markdown file. Recorded USB power and data and a bottom-loading cassette with two cable layers inside the handle and room for more below. [Consolidated requirements](requirements/requirements.md)
-- Next prototype check is to fit the complete 5 m cable with the original connectors and controller, then check bend radii, cassette insertion, and removal. Use the results to refine the assembly instructions for an independent build.
+Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
 
-### 1 December 2026 — Documentation and validation planning
+### 8. Dezember 2026 – Repository und Dokumentation
 
-- The documentation sprint called for an English README, editable CAD files and STEP exports, a parts list with quantities and sources, and print and assembly instructions.
-- Planned validation was to have someone outside the team try the prototype and observe grip comfort, cable handling, and live video while recording any issues for the next revision.
+- Projektdateien ins Team-Repository übernommen. Am 9. Dezember Doku übersetzt und Altstände archiviert. [README](../README.md) · [Archiv](../archive/README.md)
+- Anforderungen gebündelt und USB-Anbindung sowie Kassette mit zwei Wickellagen im Griff dokumentiert. [Anforderungsliste](requirements/requirements.md)
+- Als Nächstes Biegeradien, Einschub und Entnahme mit dem 5-m-Kabel prüfen.
 
-### 24 November 2026 — Fit and print preparation
+### 1. Dezember 2026 – Abgabe und Nutzertest
 
-- The FabLab review focused on whether the printed parts assembled freely and their snap fits held securely. The phone holder and camera insert were useful checkpoints for dimensional fit.
-- Planned the final print check around clearances, part orientation, and whether assembly could be repeated with consistent results.
+- Englische README, CAD und STEP, Stückliste und Montageanleitung für die Abgabe eingeplant.
+- Externen Nutzertest zu Griff, Kabel und Livebild vorgesehen.
 
-### 17 November 2026 — Cable routing and structural refinement
+### 24. November 2026 – Passung und Druck
 
-- The refinement sprint focused on reducing material while keeping the handle stiff enough to resist bending and twisting during use.
-- The cable routing task was to allow enough space near the exit for a gradual bend and protect the connector from being pulled during handling.
+- Im FabLab standen Passung von Handyhalter und Kameraeinsatz sowie der Halt der Rastungen im Fokus.
+- Für den nächsten Druck Spiel, Ausrichtung und wiederholbare Montage einplanen.
 
-### 10 November 2026 — CAD detail and drawings
+### 17. November 2026 – Griff und Kabelführung
 
-- Prepared technical drawings for the first main components in accordance with DIN ISO. Specified geometric tolerances and clearances at mating surfaces and snap hooks so the FDM-printed parts could be assembled and adjusted without binding.
-- Detailed the phone holder and insert. The internal guide rail positions and friction-clamps the phone, cutouts reduce material and weight, and the tilt improves screen readability.
-- Detailed the stepped, angled camera passage, USB cable route, and tapered mount for disposable ear specula. The 2D views use full cross-sections and main assembly item numbers. Further component detailing was planned for later iterations.
+- Griff leichter auslegen und gegen Biegung und Verdrehung stabil halten.
+- Kabelauslass mit sanftem Bogen und Zugentlastung vorsehen.
 
-### 3 November 2026 — First print findings and iteration
+### 10. November 2026 – CAD und Zeichnungen
 
-- The first Concept 2 print exposed fit and tolerance issues. The next CAD pass was to correct those dimensions before reprinting.
-- Planned a first print of Concept 1 to assess handling and cable-guide fit, then to refine the requirements and functional structure using the initial print findings.
-- Planned to print and assemble the revised parts for both concepts, compare them, and select the final design.
+- Zeichnungen nach DIN ISO erstellt und Spiel an Fügestellen und Schnapphaken vorgesehen.
+- Handyhalter mit Führungsschiene, Reibklemmung, Aussparungen und Neigung ausgearbeitet.
+- Kamerakanal, USB-Durchführung und Ohrtrichterkonus im Schnitt dargestellt.
 
-### 27 October 2026 — Prototype review and fit checks
+### 3. November 2026 – Erste Druckergebnisse
 
-- The review focused on fit between printed parts, snap engagement, and whether the housing could be opened and reassembled easily.
-- The next prototype task was to check space for the USB endoscope and its cable against the CAD model and record any interference for the next revision.
+- Beim ersten Druck von Konzept 2 Passungsprobleme erkannt. CAD-Korrekturen vorgesehen.
+- Erstdruck von Konzept 1 für den Griff- und Kabelführungstest geplant.
+- Danach Anforderungen und Funktionsstruktur schärfen, beide Konzepte montieren und vergleichen.
 
-### 20 October 2026 — Prototyping and design for disassembly
+### 27. Oktober 2026 – Prototypenreview
 
-- The prototyping session focused on snap fits and screw-free joints so the head and camera could be reached for cleaning or maintenance.
-- The first fit check was to compare the printed housing and camera insert with the actual components before committing to tighter clearances.
+- Review zu Passungen, Rastungen und Zerlegen des Gehäuses.
+- Bauraum für USB-Endoskop und Kabel im CAD prüfen.
 
-### 13 October 2026 — Physician interview and early concepts
+### 20. Oktober 2026 – Schraubenlose Montage
 
-- The physician interview was the focus of the session. Relevant questions for the otoscope covered one-handed handling, cleaning, and what the user needs to see on the phone during an examination.
-- The follow-up task was to start CAD drafts and list the components to order, including the endoscope camera and disposable specula.
+- Schnappverbindungen für den Zugang zu Kopf und Kamera vorgesehen.
+- Passprobe mit Gehäuse, Kameraeinsatz und Originalteilen eingeplant.
 
-### 6 October 2026 — Requirements and functional structure
+### 13. Oktober 2026 – Arztgespräch und erste Entwürfe
 
-- The requirements work focused on one-handed use, a clear image, a secure speculum mount, and a housing that can be printed and cleaned.
-- The work was to map illumination, viewing, and image capture and transfer in the functional structure and prepare questions about required features for the physician interview. [Functional structure](functional-structure.docx)
+- Fragen zur Einhandbedienung, Reinigung und Bildanzeige fürs Arztgespräch.
+- CAD-Entwürfe und Bestellliste für Kamera und Ohrtrichter als nächste Aufgaben festgehalten.
 
-### 29 September 2026 — Reference design and CAD analysis
+### 6. Oktober 2026 – Anforderungen und Funktionen
 
-- The first sprint called for reviewing the Glia otoscope CAD and mapping the interface between the existing speculum mount and the new digital head.
-- The CAD check was to identify the space needed for the camera and cable and flag print constraints such as thin walls, overhangs, and tight fits.
+- Anforderungen an Bedienung, Bild, Ohrtrichteraufnahme und Druckbarkeit gesammelt.
+- Beleuchtung, Sicht und Bildübertragung als Teilfunktionen vorgesehen. [Funktionsstruktur](functional-structure.docx)
 
-### 22 September 2026 — Kickoff and project scope
+### 29. September 2026 – Referenzmodell und CAD
 
-- The kickoff introduced open hardware design and the project brief for a smartphone otoscope based on an existing open-source design.
-- The starting task was to define the digital upgrade around the existing speculum interface and consider how a compact camera could send a usable image to a phone.
+- Analyse der Glia-Aufnahme und der Schnittstelle zum digitalen Kopf eingeplant.
+- Platzbedarf für Kamera und Kabel sowie Wandstärken und Überhänge als Prüfpunkte notiert.
+
+### 22. September 2026 – Projektstart
+
+- Open-Hardware-Ansatz und Projektauftrag vorgestellt.
+- Digitales Upgrade mit Kamera, Smartphone und bestehender Ohrtrichteraufnahme als Aufgabe umrissen.
