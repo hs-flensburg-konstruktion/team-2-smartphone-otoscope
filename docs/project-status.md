@@ -16,11 +16,9 @@ Team 2 entwickelt ein kompaktes Smartphone-Otoskop. [Anforderungsliste](requirem
 
 Beschafft wurden eine USB-Endoskopkamera und zwei Typen Einweg-Ohrtrichter. [Kamera](https://www.amazon.de/dp/B07R6PPGQY) · [GUCK](https://www.doccheckshop.de/p/100167-3-einweg-ohrtrichter-guck/) · [Standard](https://www.doccheckshop.de/p/103157-0-einmal-trichter/)
 
-## Beiträge im Repository
+## Arbeitsaufteilung
 
-- [ju111an]
-- [PaulderPaul](https://github.com/PaulderPaul) hat die Fusion- und STEP-Dateien des Kameramodells und die V1-Baugruppe hochgeladen. [Fusion](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/2c90b27b5fad505b0b67c992251a72e7e3aad3eb) · [STEP](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/d75c72ec85e9a136d3771d1b75a22c834ef130f1) · [V1](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/bee0604c6f08b8ce125d469af070b469a3083a54)
-- [PaulderPaul](https://github.com/PaulderPaul) hat die Dateien für Stückliste und Montageanleitung angelegt. [Stückliste](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/4f8e021890c75b1fb94fb7f5bc355e2bef03fbde) · [Montageanleitung](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/770379d88a4d511bc9aa54ca0516a7278b95aee9)
+-
 
 ## Wochenlog
 
