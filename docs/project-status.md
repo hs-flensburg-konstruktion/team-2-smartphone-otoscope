@@ -47,11 +47,10 @@ Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
 - Griff leichter auslegen und gegen Biegung und Verdrehung stabil halten.
 - Kabelauslass mit sanftem Bogen und Zugentlastung vorsehen.
 
-### 10. November 2026 – CAD und Zeichnungen
+### 10. November 2026 – CAD
 
-- Zeichnungen nach DIN ISO erstellt und Spiel an Fügestellen und Schnapphaken vorgesehen.
+- Fügestellen und Schnapphaken vorgesehen.
 - Handyhalter mit Führungsschiene, Reibklemmung, Aussparungen und Neigung ausgearbeitet.
-- Kamerakanal, USB-Durchführung und Ohrtrichterkonus im Schnitt dargestellt.
 
 ### 3. November 2026 – Erste Druckergebnisse
 
