@@ -35,6 +35,6 @@ All CAD-Files created with Fusion, this includes *.f3d* and *.f3z* and the accoc
 
 The [Phone holder](             hier link einfügen            ) originally created by [Vedansh Goenka](https://vedanshblog.netlify.app/bike-phone-mount/) falls under the [Creative Commons - Attribution - Share Alike](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
-All CAD-Files created with Solidcraft, this includes .__________, can be used freely and fall under the [CERN-OHL](https://cern-ohl.web.cern.ch/) License.
+All other CAD-Files, this includes files created with [solidcraft](https://solidcraft.io/), can be used freely and fall under the [CERN-OHL](https://cern-ohl.web.cern.ch/) License.
 
 All texts and pictures in this repository are under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/deed.de) License.
