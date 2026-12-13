@@ -33,7 +33,7 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 
 All CAD-Files created with Fusion, this includes *.f3d* and *.f3z* and the accociated files with the same name, are not to be used commercially. Because they were made with the "Autodesk education edition" and thus follow the [License Agreement by Autodesk](https://www.autodesk.com/company/legal-notices-trademarks/access-use/subscription-offerings).
 
-The [Phone holder](             hier link einfügen            ) originally created by [Vedansh Goenka](https://vedanshblog.netlify.app/bike-phone-mount/) falls under the [Creative Commons - Attribution - Share Alike](https://creativecommons.org/licenses/by-sa/4.0/) license.
+The [Phone holder](../source_files/phone_holder/) originally created by [Vedansh Goenka](https://vedanshblog.netlify.app/bike-phone-mount/) falls under the [Creative Commons - Attribution - Share Alike](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
 All other CAD-Files, this includes files created with [solidcraft](https://solidcraft.io/), can be used freely and fall under the [CERN-OHL](https://cern-ohl.web.cern.ch/) License.
 
