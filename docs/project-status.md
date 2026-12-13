@@ -18,7 +18,7 @@ Beschafft wurden eine USB-Endoskopkamera und zwei Typen Einweg-Ohrtrichter. [Kam
 
 ## Beiträge im Repository
 
-- [ju111an](https://github.com/ju111an) hat die Anforderungen gebündelt und Projektstatus, README und Archiv gepflegt. [Anforderungen](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/b8988373a231c8c2a0199b94244d3e3e11dd1e83) · [Projektstatus](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/dde6052cb0a1c43476d134af1a5074b6753d5dd5) · [README](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/6da1b42dc5b42af33a5ca25145af4c4c8e702f14) · [Archiv](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/54426af436975f28c9326948f99279af588df40b)
+- [ju111an]
 - [PaulderPaul](https://github.com/PaulderPaul) hat die Fusion- und STEP-Dateien des Kameramodells und die V1-Baugruppe hochgeladen. [Fusion](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/2c90b27b5fad505b0b67c992251a72e7e3aad3eb) · [STEP](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/d75c72ec85e9a136d3771d1b75a22c834ef130f1) · [V1](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/bee0604c6f08b8ce125d469af070b469a3083a54)
 - [PaulderPaul](https://github.com/PaulderPaul) hat die Dateien für Stückliste und Montageanleitung angelegt. [Stückliste](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/4f8e021890c75b1fb94fb7f5bc355e2bef03fbde) · [Montageanleitung](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/commit/770379d88a4d511bc9aa54ca0516a7278b95aee9)
 
