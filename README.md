@@ -29,8 +29,6 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 - [Functional structure](docs/functional-structure.docx)
 - [Archive of earlier project files](archive/README.md)
 
-The project files originated in the [Team 2 folder in the previous repository](https://github.com/hs-flensburg-konstruktion/Digital-Dermatoscope/tree/b2f476c8e27a9fd537a6ae9b47c2fcabc2ba772f/Smartphone-Otoskop-%28Team-2%29).
-
 ## License
 
 All CAD-Files created with Fusion, this includes .f3d, are not to be used commercially. Because they were made with the "Autodesk education edition" and thus follow the [License Agreement by Autodesk](https://www.autodesk.com/company/legal-notices-trademarks/access-use/subscription-offerings).
