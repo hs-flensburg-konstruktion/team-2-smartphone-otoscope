@@ -24,6 +24,6 @@ Die Anleitung zeigt den Aufbau des Prototyps am Arbeitstisch. Lege die sieben Dr
 
 Die letzten beiden Schritte zeigt das Video als CAD-Ansicht der fertigen Baugruppe.
 
-8. **Schiebe die Handyhalterung von hinten in den Griffkopf.** Die Rückseite liegt gegenüber der Kameraspitze. Setze beide Schienen der Basis gleichzeitig an den Führungen an und schiebe die Basis gerade bis zum Anschlag. Prüfe, ob beide Schienen vollständig sitzen.
+8. **Schiebe die Handyhalterung von hinten in den Griffkopf.** Die Klemmbacken zeigen nach hinten, von der Kameraspitze weg. Setze beide Schienen der Basis gleichzeitig an den Führungen an und schiebe die Basis gerade bis zum Anschlag. Prüfe, ob beide Schienen vollständig sitzen.
 9. Öffne die Klemme mit dem Knauf. Lege das Smartphone an die feste Backe, führe den Schieber heran und ziehe den Knauf vorsichtig fest. Lass Tasten und USB-Anschluss frei.
 10. Verbinde die Kamera erneut. Prüfe das Livebild an derselben waagerechten Kante und kontrolliere, ob das Kabel spannungsfrei liegt.
