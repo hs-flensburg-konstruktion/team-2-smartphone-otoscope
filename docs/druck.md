@@ -33,6 +33,10 @@ Drucke jedes Teil einmal bei 100 % Maßstab. Die Gesamtbaugruppe und die Kamerar
 
 ## Vorschau und Nacharbeit
 
+Die grünen Baumstützen tragen die seitlichen Überhänge der Griffhülse.
+
+![Slicer-Vorschau der sieben Teile mit grünen Baumstützen unter der Halterung für das Bedienteil](images/druckvorschau.png)
+
 - Prüfe in der Vorschau die Auflageflächen, den Brim und die Stützen an Griffhülse und Klemme.
 - Entferne nach dem Abkühlen Brim und Stützen. Prüfe Kabelkanäle, Gewinde, Schiebeführungen und Bajonett auf Reste. Teste die Passung ohne Kamera und Smartphone.
 
