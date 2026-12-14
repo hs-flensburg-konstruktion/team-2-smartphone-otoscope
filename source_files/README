@@ -1,1 +1,1 @@
-Camera reference models are in camera_model/. The current assembly and print files are in ../final/.
+Keep solidcraft/ and phone_holder/ together. Open solidcraft/Smartphone_Otoscope.sc for the assembly. Clamp exports are in phone_holder/, other exports in step/ and stl/. Camera references are in camera_model/.

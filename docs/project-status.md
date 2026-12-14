@@ -30,7 +30,7 @@ Aktham Taoufik Saadi:
   * Handyhalterung Prototyp
   * Prototyp für Griff und Kabelhalterung
 * [License text](../README.md)
-* [Phone Holder](../final/phone_holder/) Anpassung
+* [Phone Holder](../source_files/phone_holder/) Anpassung
 * Ideenfindung
 * Github Anpassungen
 

@@ -17,23 +17,23 @@ The 8 mm dimension refers to the probe body. The 4 mm dimension refers to the sp
 
 ## Printed parts
 
-Download the entire [final folder](../final/) and open [Smartphone_Otoscope.sc](../final/solidcraft/Smartphone_Otoscope.sc). Keep `solidcraft/` and `phone_holder/` side by side so the assembly can find its parts. The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
+Download the entire [source_files folder](../source_files/) and open [Smartphone_Otoscope.sc](../source_files/solidcraft/Smartphone_Otoscope.sc). Keep `solidcraft/` and `phone_holder/` side by side so the assembly can find its parts. The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
 
 | Qty | Part | Files |
 | ---: | --- | --- |
-| 1 | V4 grip sleeve | [SolidCraft](../final/solidcraft/Grip_Sleeve.sc) · [STEP](../final/step/Grip_Sleeve.step) · [STL](../final/stl/Grip_Sleeve.stl) |
-| 1 | Cable spool | [SolidCraft](../final/solidcraft/Cable_Spool.sc) · [STEP](../final/step/Cable_Spool.step) · [STL](../final/stl/Cable_Spool.stl) |
-| 1 | V3 camera mount, left | [SolidCraft](../final/solidcraft/Camera_Mount.sc) · [STEP](../final/step/Camera_Mount_Left.step) · [STL](../final/stl/Camera_Mount_Left.stl) |
-| 1 | V3 camera mount, right | [SolidCraft](../final/solidcraft/Camera_Mount.sc) · [STEP](../final/step/Camera_Mount_Right.step) · [STL](../final/stl/Camera_Mount_Right.stl) |
-| 1 | Phone clamp base | [SolidCraft](../final/phone_holder/Phone_Clamp_Base.sc) · [STEP](../final/phone_holder/Phone_Clamp_Base.step) · [STL](../final/phone_holder/Phone_Clamp_Base.stl) |
-| 1 | Sliding jaw | [SolidCraft](../final/phone_holder/Sliding_Jaw.sc) · [STEP](../final/phone_holder/Sliding_Jaw.step) · [STL](../final/phone_holder/Sliding_Jaw.stl) |
-| 1 | Adjustment knob | [SolidCraft](../final/phone_holder/Adjustment_Knob.sc) · [STEP](../final/phone_holder/Adjustment_Knob.step) · [STL](../final/phone_holder/Adjustment_Knob.stl) |
+| 1 | V4 grip sleeve | [SolidCraft](../source_files/solidcraft/Grip_Sleeve.sc) · [STEP](../source_files/step/Grip_Sleeve.step) · [STL](../source_files/stl/Grip_Sleeve.stl) |
+| 1 | Cable spool | [SolidCraft](../source_files/solidcraft/Cable_Spool.sc) · [STEP](../source_files/step/Cable_Spool.step) · [STL](../source_files/stl/Cable_Spool.stl) |
+| 1 | V3 camera mount, left | [SolidCraft](../source_files/solidcraft/Camera_Mount.sc) · [STEP](../source_files/step/Camera_Mount_Left.step) · [STL](../source_files/stl/Camera_Mount_Left.stl) |
+| 1 | V3 camera mount, right | [SolidCraft](../source_files/solidcraft/Camera_Mount.sc) · [STEP](../source_files/step/Camera_Mount_Right.step) · [STL](../source_files/stl/Camera_Mount_Right.stl) |
+| 1 | Phone clamp base | [SolidCraft](../source_files/phone_holder/Phone_Clamp_Base.sc) · [STEP](../source_files/phone_holder/Phone_Clamp_Base.step) · [STL](../source_files/phone_holder/Phone_Clamp_Base.stl) |
+| 1 | Sliding jaw | [SolidCraft](../source_files/phone_holder/Sliding_Jaw.sc) · [STEP](../source_files/phone_holder/Sliding_Jaw.step) · [STL](../source_files/phone_holder/Sliding_Jaw.stl) |
+| 1 | Adjustment knob | [SolidCraft](../source_files/phone_holder/Adjustment_Knob.sc) · [STEP](../source_files/phone_holder/Adjustment_Knob.step) · [STL](../source_files/phone_holder/Adjustment_Knob.stl) |
 
-**Assembly for reference** · [SolidCraft](../final/solidcraft/Smartphone_Otoscope.sc) · [STEP](../final/step/Smartphone_Otoscope.step) · [STL](../final/stl/Smartphone_Otoscope.stl)
+**Assembly for reference** · [SolidCraft](../source_files/solidcraft/Smartphone_Otoscope.sc) · [STEP](../source_files/step/Smartphone_Otoscope.step) · [STL](../source_files/stl/Smartphone_Otoscope.stl)
 
 The cable spool is fixed. Five rigid joints locate the sleeve, camera mount and clamp base on the spool, and the sliding jaw and knob on the base. SolidCraft found no solid overlaps in this position. The model does not simulate clamp travel or bayonet rotation. The assembly STL is for viewing only.
 
-The clamp base, sliding jaw and knob are based on [Vedansh Goenka’s phone mount](https://vedanshblog.netlify.app/bike-phone-mount/) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [final clamp files](../final/phone_holder/) and [project licence information](../README.md#license).
+The clamp base, sliding jaw and knob are based on [Vedansh Goenka’s phone mount](https://vedanshblog.netlify.app/bike-phone-mount/) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [final clamp files](../source_files/phone_holder/) and [project licence information](../README.md#license).
 
 ## Smartphone and app
 
