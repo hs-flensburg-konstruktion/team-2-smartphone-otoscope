@@ -17,7 +17,7 @@ The 8 mm dimension refers to the probe body. The 4 mm dimension refers to the sp
 
 ## Printed parts
 
-[Snapmaker Orca project for all seven parts](../source_files/Otoscope_U1_PETG.3mf) · [Print settings (DE)](druck.md)
+[3MF project for all seven parts](../source_files/Otoscope_U1_PETG.3mf) · [Print settings (DE)](druck.md)
 
 Download the repository and keep `assembly/` and `source_files/` side by side. Open [Smartphone_Otoscope.sc](../assembly/Smartphone_Otoscope.sc). The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
 

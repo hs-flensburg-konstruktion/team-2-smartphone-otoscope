@@ -2,7 +2,7 @@
 
 [Montagevideo öffnen (MP4)](assembly.mp4) · [Stückliste und App-Links](../docs/bom.md) · [Griffkomponenten](../source_files/grip_components/) · [Handyhalterung](../source_files/phone_holder/)
 
-[3MF für Snapmaker Orca](../source_files/Otoscope_U1_PETG.3mf) · [Druckanforderungen](../docs/druck.md)
+[3MF-Projekt](../source_files/Otoscope_U1_PETG.3mf) · [Druckanforderungen](../docs/druck.md)
 
 ## Gesamtbaugruppe
 

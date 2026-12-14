@@ -2,7 +2,7 @@
 
 A Design Engineering 3 project at Flensburg University of Applied Sciences. Team 2 is developing a compact smartphone otoscope and comparing two design concepts.
 
-**3D print** · [Snapmaker U1 PETG project](source_files/Otoscope_U1_PETG.3mf) · [Druckeinstellungen (DE)](docs/druck.md)
+**3D print** · [3MF project](source_files/Otoscope_U1_PETG.3mf) · [Druckeinstellungen (DE)](docs/druck.md)
 
 **Assembly (DE)** · [Montagevideo (MP4)](assembly/assembly.mp4) · [Schritt-für-Schritt-Anleitung](assembly/)
 
