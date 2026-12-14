@@ -1,13 +1,72 @@
 # Smartphone-Otoskop – Projektstatus und Entwicklungslog
 
-Team 2 entwickelt ein kompaktes Smartphone-Otoskop. [Anforderungsliste](requirements/requirements.md) · [Funktionsstruktur](functional-structure.docx)
+Team 2 hat ein kompaktes Smartphone-Otoskop entwickelt. [Anforderungsliste](requirements/requirements.md) · [Funktionsstruktur](functional-structure.docx)
 
-## Konzepte
+## Funktionsweise
+
+Das Smartphone versorgt die USB-Kamera und ihre LEDs mit Strom und zeigt das Livebild an. Vor dem Einschieben richtet man die Kamera im Livebild an einer waagerechten Kante aus. Die beiden Hälften des Kamerahalters nehmen die Kamera auf und führen das Kabel im Bogen zum Wickelkern. Vor der Kamera sitzt der austauschbare Ohrtrichter.
+
+Das 5 m lange Originalkabel liegt aufgewickelt im Griff. Der Bajonettverschluss verbindet die Griffhülse mit dem Wickelkern. Das Bedienteil sitzt außen an der Griffhülse. Die Handyhalterung wird von hinten in die beiden Führungen eingeschoben. Mit dem Knauf lässt sich das Smartphone zwischen der festen Backe und dem Schieber einspannen.
+
+[Montage mit Video](../assembly/) · [Druckanleitung](druck.md) · [Stückliste](bom.md)
+
+## Konstruktionsentscheidungen
+
+### Griff und Kabeltrommel
+
+| Stand | Entscheidung und Grund |
+| --- | --- |
+| V1 – Runder Griff | Der erste Entwurf diente zur Erprobung der Grundform. Beim Versuch, das Kabel zu kürzen, ließen sich die feinen Adern nur schwer löten. Deshalb blieb das Originalkabel für die weiteren Entwürfe ungekürzt. |
+| V2 – Offene Trommel | Die Trommel unten am Griff nahm die überschüssige Kabellänge auf. Die Wicklung war zugänglich, lag aber offen. |
+| V3 – Aufgeklipste Hülle | Eine abnehmbare Hülle deckte die Wicklung ab und ließ sich für den Zugang zum Kabel lösen. |
+| V4 – Bajonettverschluss | Eine kurze Drehung verriegelt die Hülse. Zum Austausch der Kamera lässt sich der Wickelkern wieder entnehmen, ohne das Kabel zu trennen. |
+
+### Kamerahalter und Smartphone
+
+Der erste Kamerahalter (V1) bildete die benötigte Form ab. Bei V2 stand die Druckbarkeit im Vordergrund. Für V3 verkleinerten wir den Halter, damit er besser in den Griff passt. Die zwei Hälften lassen sich mit offenen Kabelkanälen nach oben drucken. Bei der Montage kann man das Kabel direkt einlegen.
+
+Die Handyhalterung sitzt auf zwei Schienen. Dadurch lässt sie sich unabhängig vom Kameramodul abnehmen. Der Schieber passt die Klemmweite an das Smartphone an.
+
+## Funktionstest und nächste Version
+
+**Ergebnis des Teamtests:** Im Teamtest funktionierte der aufgebaute Prototyp wie vorgesehen. Die Maxpow-Kamera lieferte ein Livebild. Der DocCheck-Guck-Ohrtrichter mit 4 mm Öffnung passte auf die Aufnahme. Die alternative Vorth-Kamera wurde noch nicht getestet.
+
+Der Funktionstest gibt noch keinen Aufschluss über die Lebensdauer des Kabels. Ein externer Nutzertest ist bislang nicht dokumentiert.
+
+| Geplante Änderung | Ziel und Prüfung am nächsten Prototyp |
+| --- | --- |
+| Bedienteil an der Kabeltrommel statt an der Griffhülse befestigen | Trommel und Bedienteil sollen sich gemeinsam entnehmen lassen. Beim Einsetzen und Herausnehmen prüfen, ob das Kabel locker bleibt. Im montierten Zustand müssen die Tasten erreichbar sein. |
+| Kabelführung überarbeiten | Das Risiko eines Kabelbruchs durch enge Biegungen und Zug reduzieren. Die Übergänge am Kamerahalter und am Bedienteil verrunden und die Zugentlastung prüfen. Nach wiederholter Montage auf Knicke, Quetschstellen und Zug an den Anschlüssen achten. |
+
+## Arbeitsaufteilung
+
+### Julian ([Ju111an](https://github.com/Ju111an))
+
+- Griff und Kabeltrommel bis zum Bajonettverschluss weiterentwickelt. Das Kürzen des Kabels erprobt und die Lösung mit ungekürztem Originalkabel umgesetzt.
+- Kamerahalter für den Druck und den Einbau in den Griff überarbeitet. Prototypen gedruckt und montiert.
+- Die finalen Komponenten in SolidCraft zur [Gesamtbaugruppe](../assembly/) zusammengeführt, die Einbaurichtung der Handyhalterung korrigiert und STEP- und STL-Dateien bereitgestellt.
+- Das 3MF-Druckprojekt, die Druckanleitung mit Slicer-Bildern, die Stückliste und die Montageanleitung mit Video erstellt.
+- Die Projektdateien auf GitHub strukturiert, ältere Stände archiviert und die Lizenzhinweise zusammengeführt.
+
+### Aktham Taoufik Saadi
+
+- Anforderungsliste und Funktionsstruktur erstellt und ins Englische übersetzt.
+- Zwei Griffentwürfe entwickelt und beim zweiten Entwurf die Ergonomie überarbeitet.
+
+### Paul Wilde
+
+- [CAD-Prototypen](../archive/source_files/versions_by_PaulderPaul) für Handyhalterung, Griff und Kabelhalterung entwickelt.
+- Die [Handyhalterung](../source_files/phone_holder/) angepasst und an der Ideenfindung mitgewirkt.
+- Lizenztexte und GitHub-Struktur mitbearbeitet.
+
+## Frühere Konzepte und Beschaffung
+
+Die folgenden Angaben dokumentieren die Konzeptphase. Für den Nachbau gilt die [aktuelle Stückliste](bom.md).
 
 - **Konzept 1** hat einen kompakten Kopf mit fester Klemmung, Kabelführung und Knickschutz.
 - **Konzept 2** hat einen abnehmbaren Kopf mit separatem Griff, Adapterhülse und Kameraeinsatz.
 
-## Bauteile und Beschaffung
+### Bauteile und Beschaffung
 
 | Konzept | Teile für den 3D-Druck |
 |---|---|
@@ -16,27 +75,14 @@ Team 2 entwickelt ein kompaktes Smartphone-Otoskop. [Anforderungsliste](requirem
 
 Beschafft wurden eine USB-Endoskopkamera und zwei Typen Einweg-Ohrtrichter. [Kamera](https://www.amazon.de/dp/B07R6PPGQY) · [GUCK](https://www.doccheckshop.de/p/100167-3-einweg-ohrtrichter-guck/) · [Standard](https://www.doccheckshop.de/p/103157-0-einmal-trichter/)
 
-## Arbeitsaufteilung
-Aktham Taoufik Saadi:
-- Anforderungsliste erstellt
-- Funktionsstrucktur erstellt
-- Erster Entwurf von dem griff Erstellt
-- Zweiter Entwurf Ergonomischer und mit neuem Design
-- Anforderungsliste und Funktionsstruktur auf Englisch übersetzt
--
-
-### Paul Wilde
-* Prototyping/CAD modelling ([Modelle](../archive/source_files/versions_by_PaulderPaul))
-  * Handyhalterung Prototyp
-  * Prototyp für Griff und Kabelhalterung
-* [License text](../README.md)
-* [Phone Holder](../source_files/phone_holder/) Anpassung
-* Ideenfindung
-* Github Anpassungen
-
 ## Wochenlog
 
 Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
+
+### 15. Dezember 2026 – Finaler Stand
+
+- Griff V4 und Kamerahalter V3 in der Gesamtbaugruppe dokumentiert. Die Klemmbacken zeigen von der Kameraspitze weg.
+- Druckprojekt, Montagevideo und Stückliste veröffentlicht. Die Befestigung des Bedienteils und die Kabelführung als nächste Arbeitspunkte festgehalten.
 
 ### 8. Dezember 2026 – Repository und Dokumentation
 
@@ -58,12 +104,11 @@ Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
 
 - Griff leichter auslegen und gegen Biegung und Verdrehung stabil halten.
 - Kabelauslass mit sanftem Bogen und Zugentlastung vorsehen.
--
 ### 10. November 2026 – CAD
 
 - Fügestellen und Schnapphaken vorgesehen.
 - Handyhalter mit Führungsschiene, Reibklemmung, Aussparungen und Neigung ausgearbeitet.
-- Este Entwurf Ergonomischer 
+- Ergonomie des ersten Entwurfs überarbeitet.
 ### 3. November 2026 – Erste Druckergebnisse
 
 - Beim ersten Druck von Konzept 2 Passungsprobleme erkannt. CAD-Korrekturen vorgesehen.
@@ -74,14 +119,14 @@ Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
 
 - Review zu Passungen, Rastungen und Zerlegen des Gehäuses.
 - Bauraum für USB-Endoskop und Kabel im CAD prüfen.
-- Erster Entwurf von dem griff Erstellt
+- Ersten Griffentwurf erstellt.
 ### 20. Oktober 2026 – Schraubenlose Montage
 
 - Schnappverbindungen für den Zugang zu Kopf und Kamera vorgesehen.
 - Passprobe mit Gehäuse, Kameraeinsatz und Originalteilen eingeplant.
 
 ### 13. Oktober 2026 – Arztgespräch und erste Entwürfe
--Funktionsstrucktur erstellt
+- Funktionsstruktur erstellt.
 - Fragen zur Einhandbedienung, Reinigung und Bildanzeige fürs Arztgespräch.
 - CAD-Entwürfe und Bestellliste für Kamera und Ohrtrichter als nächste Aufgaben festgehalten.
 
@@ -90,9 +135,8 @@ Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
 - Anforderungen an Bedienung, Bild, Ohrtrichteraufnahme und Druckbarkeit gesammelt.
 - Beleuchtung, Sicht und Bildübertragung als Teilfunktionen vorgesehen. [Funktionsstruktur](functional-structure.docx)
 
-### 29. September 2026 – Referenzmodell und CAD
+### 29. September 2026 – Bauraum und CAD
 
-- Analyse der Glia-Aufnahme und der Schnittstelle zum digitalen Kopf eingeplant.
 - Platzbedarf für Kamera und Kabel sowie Wandstärken und Überhänge als Prüfpunkte notiert.
 
 ### 22. September 2026 – Projektstart
