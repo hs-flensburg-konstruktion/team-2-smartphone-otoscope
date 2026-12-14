@@ -1,1 +1,1 @@
-Keep solidcraft/ and phone_holder/ together. Open solidcraft/Smartphone_Otoscope.sc for the assembly. Clamp exports are in phone_holder/, other exports in step/ and stl/. Camera references are in camera_model/.
+Open Smartphone_Otoscope.sc here. Keep the phone_holder/ subfolder alongside it for the linked clamp parts. STEP and STL files sit next to their SolidCraft designs. Camera references are in camera_model/.
