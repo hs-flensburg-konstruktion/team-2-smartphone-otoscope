@@ -4,9 +4,9 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 
 **3D print** · [Snapmaker U1 PETG project](source_files/Otoscope_U1_PETG.3mf) · [Druckeinstellungen (DE)](docs/druck.md)
 
-**Assembly (DE)** · [Montagevideo (MP4)](docs/assembly.mp4) · [Schritt-für-Schritt-Anleitung](docs/montage.md)
+**Assembly (DE)** · [Montagevideo (MP4)](assembly/assembly.mp4) · [Schritt-für-Schritt-Anleitung](assembly/)
 
-**Final CAD** · [CAD and print files](source_files/) · [Assembly](source_files/Smartphone_Otoscope.sc) · [Grip components](source_files/grip_components/) · [Phone holder](source_files/phone_holder/) · [Print list](docs/bom.md#printed-parts)
+**Final CAD** · [CAD and print files](source_files/) · [Assembly](assembly/Smartphone_Otoscope.sc) · [Grip components](source_files/grip_components/) · [Phone holder](source_files/phone_holder/) · [Print list](docs/bom.md#printed-parts)
 
 ## Repository structure
 
@@ -17,6 +17,7 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 │   ├── german-originals/      Original German documents
 │   ├── source_files/          Archive location for source files
 │   └── technical-drawings/    Earlier drawings of the head and phone holder
+├── assembly/                  Complete CAD assembly, video and assembly guide
 ├── docs/                      Project status, development log, and reference documents
 │   └── requirements/          Consolidated requirements
 └── source_files/              CAD files and exports

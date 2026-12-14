@@ -1,6 +1,6 @@
 # Druckanleitung für den Snapmaker U1
 
-[3MF-Projekt herunterladen](../source_files/Otoscope_U1_PETG.3mf) · [Stückliste](bom.md) · [Montage](montage.md)
+[3MF-Projekt herunterladen](../source_files/Otoscope_U1_PETG.3mf) · [Stückliste](bom.md) · [Montage](../assembly/)
 
 ## Projekt laden
 

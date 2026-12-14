@@ -19,7 +19,7 @@ The 8 mm dimension refers to the probe body. The 4 mm dimension refers to the sp
 
 [Snapmaker Orca project for all seven parts](../source_files/Otoscope_U1_PETG.3mf) · [Print settings (DE)](druck.md)
 
-Download the entire [source_files folder](../source_files/) and open [Smartphone_Otoscope.sc](../source_files/Smartphone_Otoscope.sc). Keep the `grip_components/` and `phone_holder/` subfolders next to the assembly file so the assembly can find its parts. The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
+Download the repository and keep `assembly/` and `source_files/` side by side. Open [Smartphone_Otoscope.sc](../assembly/Smartphone_Otoscope.sc). The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
 
 | Qty | Part | Files |
 | ---: | --- | --- |
@@ -31,7 +31,7 @@ Download the entire [source_files folder](../source_files/) and open [Smartphone
 | 1 | Sliding jaw | [SolidCraft](../source_files/phone_holder/Sliding_Jaw.sc) · [STEP](../source_files/phone_holder/Sliding_Jaw.step) · [STL](../source_files/phone_holder/Sliding_Jaw.stl) |
 | 1 | Adjustment knob | [SolidCraft](../source_files/phone_holder/Adjustment_Knob.sc) · [STEP](../source_files/phone_holder/Adjustment_Knob.step) · [STL](../source_files/phone_holder/Adjustment_Knob.stl) |
 
-**Assembly for reference** · [SolidCraft](../source_files/Smartphone_Otoscope.sc) · [STEP](../source_files/Smartphone_Otoscope.step) · [STL](../source_files/Smartphone_Otoscope.stl)
+**Assembly for reference** · [SolidCraft](../assembly/Smartphone_Otoscope.sc) · [STEP](../assembly/Smartphone_Otoscope.step) · [STL](../assembly/Smartphone_Otoscope.stl)
 
 The cable spool is fixed. Five rigid joints locate the sleeve, camera mount and clamp base on the spool, and the sliding jaw and knob on the base. SolidCraft found no solid overlaps in this position. The model does not simulate clamp travel or bayonet rotation. The assembly STL is for viewing only.
 
