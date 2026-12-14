@@ -25,6 +25,15 @@ Aktham Taoufik Saadi:
 - Anforderungsliste und Funktionsstruktur auf Englisch übersetzt
 -
 
+### Paul Wilde
+* Prototyping/CAD modelling ([Modelle](../archive/source_files/versions_by_PaulderPaul))
+  * Handyhalterung Prototyp
+  * Prototyp für Griff und Kabelhalterung
+* [License text](../README.md)
+* [Phone Holder](../source_files/phone_holder/) Anpassung
+* Ideenfindung
+* Github Anpassungen
+
 ## Wochenlog
 
 Die Einträge beruhen auf dem Vorlesungsplan und den Projektunterlagen.
