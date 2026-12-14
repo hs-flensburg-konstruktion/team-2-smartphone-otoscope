@@ -41,10 +41,13 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 
 ## License
 
-All CAD-Files created with Fusion, this includes *.f3d* and *.f3z* and the accociated files with the same name, are not to be used commercially. Because they were made with the "Autodesk education edition" and thus follow the [License Agreement by Autodesk](https://www.autodesk.com/company/legal-notices-trademarks/access-use/subscription-offerings).
+The [repository licence notice](LICENSE) lists the applicable terms and third-party credits.
 
-The [phone holder](source_files/phone_holder/), including the clamp base, sliding jaw and adjustment knob, originally created by [Vedansh Goenka](https://vedanshblog.netlify.app/bike-phone-mount/) falls under the [Creative Commons - Attribution - Share Alike](https://creativecommons.org/licenses/by-sa/4.0/) license.
+| Files | Terms |
+| --- | --- |
+| Original Team 2 hardware, including the [grip components](source_files/grip_components/) | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt) |
+| [Phone holder](source_files/phone_holder/) adapted from [Vedansh Goenka’s design](https://vedanshblog.netlify.app/bike-phone-mount/) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| Original project text and images | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| [Camera references](source_files/camera_model/), archived Fusion Education files and corresponding exports | Non-commercial use only. See [Autodesk terms](https://www.autodesk.com/company/terms-of-use/en/offering-types-and-benefits). |
 
-All other CAD-Files, this includes files created with [solidcraft](https://solidcraft.io/), can be used freely and fall under the [CERN-OHL](https://cern-ohl.web.cern.ch/) License.
-
-All texts and pictures in this repository are under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/deed.de) License.
+The assembly and 3MF print project combine parts under different terms. Keep the notices for both the grip and phone holder when sharing them.

@@ -10,4 +10,4 @@ The clamp base, sliding jaw and adjustment knob in SC, STEP and STL are Team 2�
 - When distributing adaptations, use CC BY-SA 4.0 or a compatible licence.
 - Do not impose additional legal or technical restrictions on the licensed rights.
 
-[Project licence notice](../../README.md#license)
+[Original model listing](https://www.thingiverse.com/thing:4878130) · [Local licence text](../../LICENSES/CC-BY-SA-4.0.txt) · [Project licence notice](../../LICENSE)

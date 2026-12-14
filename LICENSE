@@ -1,0 +1,67 @@
+Smartphone Otoscope — Team 2, Flensburg University of Applied Sciences
+Copyright (c) 2026 the respective project contributors
+
+This repository contains works under different terms. The scope below
+applies only to rights held by the contributors. Existing third-party
+notices and obligations remain in effect.
+
+1. Original hardware designs — CERN-OHL-W-2.0
+
+Team 2 licenses its original hardware designs under the CERN Open
+Hardware Licence Version 2 – Weakly Reciprocal (CERN-OHL-W-2.0).
+This covers the grip sleeve, cable spool and camera mount in
+source_files/grip_components/, their STEP and STL exports, and the
+team's original hardware contributions elsewhere, including assembly
+work, subject to the exceptions below.
+
+Source Location: https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope
+Full terms: LICENSES/CERN-OHL-W-2.0.txt
+https://cern-ohl.web.cern.ch/
+
+Keep the applicable notices and identify modifications. When distributing
+products, follow section 4 of the licence, including the requirements for
+access to the Complete Source. See the licence for the treatment of
+External Material and Available Components.
+
+2. Phone holder — CC BY-SA 4.0
+
+The project records the phone holder under Creative Commons Attribution-
+ShareAlike 4.0 International. Team 2 distributes its adaptations of the
+clamp base, sliding jaw and adjustment knob under these terms, including
+the files in source_files/phone_holder/ and their exports.
+
+Original design: Fully 3D Printed Phone Mount for Bike + Files
+Author: Vedansh Goenka (2021)
+https://vedanshblog.netlify.app/bike-phone-mount/
+https://www.thingiverse.com/thing:4878130
+Changes: Team 2 adapted the mount for the otoscope's sliding interface
+and integrated the clamp into the assembly. The original author also
+credits the Phone Tripod Mount at https://www.thingiverse.com/thing:2423960.
+Retain upstream attribution and any applicable original terms.
+
+3. Documentation — CC BY-SA 4.0
+
+Team 2's original text and images are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International. Credit the respective authors,
+link to the licence, identify changes and apply the ShareAlike terms
+when sharing adaptations. Third-party assets retain their own terms.
+
+Full terms for sections 2 and 3: LICENSES/CC-BY-SA-4.0.txt
+https://creativecommons.org/licenses/by-sa/4.0/
+
+4. Fusion Education files — non-commercial restriction
+
+The project's non-commercial restriction applies to Fusion Education
+CAD files (.f3d and .f3z) and corresponding exports, including the
+camera reference models and archived Fusion designs. These files are
+excluded from the open hardware grant above. This notice does not grant
+rights to Autodesk software or override Autodesk's terms.
+https://www.autodesk.com/company/terms-of-use/en/offering-types-and-benefits
+
+5. Combined files
+
+The Smartphone_Otoscope assembly in assembly/ and the print project
+source_files/Otoscope_U1_PETG.3mf contain both grip and clamp designs.
+The respective terms above continue to apply to each contribution.
+Keep this notice, the applicable licence texts and the source location
+with shared copies. A change of file format does not change the terms.

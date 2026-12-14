@@ -12,8 +12,8 @@ The SC, STEP and STL assembly files combine the grip and phone holder. Keep both
 
 | Folder | Terms recorded by the project |
 | --- | --- |
-| [Grip components](grip_components/) | CERN OHL. The version and variant are unspecified. |
+| [Grip components](grip_components/) | [CERN-OHL-W-2.0](../LICENSES/CERN-OHL-W-2.0.txt) · Weakly reciprocal. |
 | [Phone holder](phone_holder/) | CC BY-SA 4.0. Credit Vedansh Goenka, identify changes and share adaptations under the same terms. |
 | [Camera models](camera_model/) | Autodesk Education. No commercial use of the Fusion files or their matching exports. |
 
-See the [repository licence notice](../README.md#license) for the terms covering text and images.
+See the [repository licence notice](../LICENSE) for the terms covering text and images.
