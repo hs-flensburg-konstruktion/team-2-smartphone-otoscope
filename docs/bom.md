@@ -17,14 +17,14 @@ The 8 mm dimension refers to the probe body. The 4 mm dimension refers to the sp
 
 ## Printed parts
 
-Download the entire [source_files folder](../source_files/) and open [Smartphone_Otoscope.sc](../source_files/Smartphone_Otoscope.sc). Keep the `phone_holder/` subfolder next to the assembly file so the assembly can find its parts. The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
+Download the entire [source_files folder](../source_files/) and open [Smartphone_Otoscope.sc](../source_files/Smartphone_Otoscope.sc). Keep the `grip_components/` and `phone_holder/` subfolders next to the assembly file so the assembly can find its parts. The assembly links six designs. The camera mount contains two bodies with separate print files. Print one of each row below. STL dimensions are in millimetres.
 
 | Qty | Part | Files |
 | ---: | --- | --- |
-| 1 | V4 grip sleeve | [SolidCraft](../source_files/Grip_Sleeve.sc) · [STEP](../source_files/Grip_Sleeve.step) · [STL](../source_files/Grip_Sleeve.stl) |
-| 1 | Cable spool | [SolidCraft](../source_files/Cable_Spool.sc) · [STEP](../source_files/Cable_Spool.step) · [STL](../source_files/Cable_Spool.stl) |
-| 1 | V3 camera mount, left | [SolidCraft](../source_files/Camera_Mount.sc) · [STEP](../source_files/Camera_Mount_Left.step) · [STL](../source_files/Camera_Mount_Left.stl) |
-| 1 | V3 camera mount, right | [SolidCraft](../source_files/Camera_Mount.sc) · [STEP](../source_files/Camera_Mount_Right.step) · [STL](../source_files/Camera_Mount_Right.stl) |
+| 1 | V4 grip sleeve | [SolidCraft](../source_files/grip_components/Grip_Sleeve.sc) · [STEP](../source_files/grip_components/Grip_Sleeve.step) · [STL](../source_files/grip_components/Grip_Sleeve.stl) |
+| 1 | Cable spool | [SolidCraft](../source_files/grip_components/Cable_Spool.sc) · [STEP](../source_files/grip_components/Cable_Spool.step) · [STL](../source_files/grip_components/Cable_Spool.stl) |
+| 1 | V3 camera mount, left | [SolidCraft](../source_files/grip_components/Camera_Mount.sc) · [STEP](../source_files/grip_components/Camera_Mount_Left.step) · [STL](../source_files/grip_components/Camera_Mount_Left.stl) |
+| 1 | V3 camera mount, right | [SolidCraft](../source_files/grip_components/Camera_Mount.sc) · [STEP](../source_files/grip_components/Camera_Mount_Right.step) · [STL](../source_files/grip_components/Camera_Mount_Right.stl) |
 | 1 | Phone clamp base | [SolidCraft](../source_files/phone_holder/Phone_Clamp_Base.sc) · [STEP](../source_files/phone_holder/Phone_Clamp_Base.step) · [STL](../source_files/phone_holder/Phone_Clamp_Base.stl) |
 | 1 | Sliding jaw | [SolidCraft](../source_files/phone_holder/Sliding_Jaw.sc) · [STEP](../source_files/phone_holder/Sliding_Jaw.step) · [STL](../source_files/phone_holder/Sliding_Jaw.stl) |
 | 1 | Adjustment knob | [SolidCraft](../source_files/phone_holder/Adjustment_Knob.sc) · [STEP](../source_files/phone_holder/Adjustment_Knob.step) · [STL](../source_files/phone_holder/Adjustment_Knob.stl) |

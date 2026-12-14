@@ -4,7 +4,7 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 
 **Assembly (DE)** · [Montagevideo (MP4)](docs/assembly.mp4) · [Schritt-für-Schritt-Anleitung](docs/montage.md)
 
-**Final CAD** · [CAD and print files](source_files/) · [Assembly](source_files/Smartphone_Otoscope.sc) · [Phone holder](source_files/phone_holder/) · [Print list](docs/bom.md#printed-parts)
+**Final CAD** · [CAD and print files](source_files/) · [Assembly](source_files/Smartphone_Otoscope.sc) · [Grip components](source_files/grip_components/) · [Phone holder](source_files/phone_holder/) · [Print list](docs/bom.md#printed-parts)
 
 ## Repository structure
 
@@ -19,6 +19,7 @@ A Design Engineering 3 project at Flensburg University of Applied Sciences. Team
 │   └── requirements/          Consolidated requirements
 └── source_files/              CAD files and exports
     ├── camera_model/          Fusion 360 models and STEP exports
+    ├── grip_components/       Grip sleeve, cable spool and camera mount (SC, STEP, STL)
     └── phone_holder/          Clamp base, sliding jaw and knob (SC, STEP, STL)
 ```
 
