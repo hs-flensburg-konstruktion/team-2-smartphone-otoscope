@@ -14,8 +14,6 @@
 | Wandschleifen | 3 |
 | Deckschichten oben / unten | 6 / 5 |
 | Füllung | 20 % Gyroid |
-| Außenwand / Innenwand | 50 / 90 mm/s |
-| Elefantenfuß-Kompensation | 0,15 mm |
 | Brim | Auto |
 | Stützen | An (Tree) |
 
