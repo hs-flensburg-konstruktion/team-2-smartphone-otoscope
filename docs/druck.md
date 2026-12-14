@@ -21,6 +21,8 @@
 
 Drucke jedes Teil einmal bei 100 % Maßstab. Die Gesamtbaugruppe und die Kamerareferenzmodelle dienen der Ansicht und gehören nicht auf die Druckplatte.
 
+![Druckplatte mit sieben Teilen. Wickelkern und Griffhülse stehen aufrecht, die beiden Kamerahälften liegen mit offenen Kabelkanälen nach oben. Rechts liegt die Klemmbasis, vorne liegen Schieber und Knauf.](images/druckausrichtung.png)
+
 | Teil | Ausrichtung |
 | --- | --- |
 | Grip Sleeve und Cable Spool | Aufrecht, breite Bodenfläche unten |
