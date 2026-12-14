@@ -2,6 +2,8 @@
 
 A Design Engineering 3 project at Flensburg University of Applied Sciences. Team 2 is developing a compact smartphone otoscope and comparing two design concepts.
 
+**Assembly (DE)** · [Montagevideo (MP4)](docs/assembly.mp4) · [Schritt-für-Schritt-Anleitung](docs/montage.md)
+
 **Final CAD** · [SolidCraft assembly and linked parts](source_files/final/solidcraft/) · [STEP](source_files/final/step/) · [STL](source_files/final/stl/) · [Print list](docs/bom.md#printed-parts)
 
 ## Repository structure
