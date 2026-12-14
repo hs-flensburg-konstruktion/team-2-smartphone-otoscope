@@ -2,6 +2,10 @@
 
 Open [Smartphone_Otoscope.sc](Smartphone_Otoscope.sc) with both component folders alongside it. Each folder includes STEP and STL exports.
 
+[Snapmaker U1 PETG project](Otoscope_U1_PETG.3mf) · [Print settings and plate layout (DE)](../docs/druck.md)
+
+The 3MF includes the grip and phone holder parts. Both component notices below apply.
+
 ## Licence and use restrictions
 
 The SC, STEP and STL assembly files combine the grip and phone holder. Keep both component notices with the assembly when sharing it. The camera models are separate references.
