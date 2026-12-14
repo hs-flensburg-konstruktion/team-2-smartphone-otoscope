@@ -11,7 +11,7 @@
 | Material | PETG |
 | Düsendurchmesser | 0,4 mm |
 | Schichthöhe | 0,20 mm |
-| Wandschleifen | 4 |
+| Wandschleifen | 3 |
 | Deckschichten oben / unten | 6 / 5 |
 | Füllung | 20 % Gyroid |
 | Außenwand / Innenwand | 50 / 90 mm/s |
