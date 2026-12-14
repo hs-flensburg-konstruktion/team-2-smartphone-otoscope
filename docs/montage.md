@@ -1,6 +1,6 @@
 # Smartphone-Otoskop montieren
 
-[Montagevideo öffnen (MP4)](assembly.mp4) · [Stückliste und App-Links](bom.md) · [Druckdateien](../source_files/final/stl/)
+[Montagevideo öffnen (MP4)](assembly.mp4) · [Stückliste und App-Links](bom.md) · [Druckdateien](../final/stl/) · [Handyhalterung](../final/phone_holder/)
 
 Die Anleitung zeigt den Aufbau des Prototyps am Arbeitstisch. Lege die sieben Druckteile, die USB-Kamera mit ungekürztem Kabel und das Smartphone bereit.
 
