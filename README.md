@@ -27,6 +27,12 @@ The assembled prototype worked as intended in the team’s functional check. The
 | Move the inline controller from the grip sleeve to the cable spool. | Remove and reinstall the spool with the controller attached. Check that the buttons remain accessible and the cable stays slack. |
 | Revise the cable guides to reduce the risk of wire breakage. | Check the bends at the camera mount and controller during repeated assembly. Look for pinching, sharp bends and strain on the connectors. |
 
+### [GitHub Issues](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues)
+
+- **Design improvements** — [Cable routing and strain relief](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/1), [controller mount](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/2) and [camera alignment guide](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/4)
+- **Prototype tests** — [Printed phone holder fit](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/3) and [Vorth camera compatibility](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/5)
+- **English translations** — [Assembly guide](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/6) and [printing guide](https://github.com/hs-flensburg-konstruktion/team-2-smartphone-otoscope/issues/7)
+
 ## Repository structure
 
 ```text
