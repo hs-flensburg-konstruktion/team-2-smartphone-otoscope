@@ -48,10 +48,10 @@ Der Funktionstest gibt noch keinen Aufschluss über die Lebensdauer des Kabels. 
 - Das 3MF-Druckprojekt, die Druckanleitung mit Slicer-Bildern, die Stückliste und die Montageanleitung mit Video erstellt.
 - Die Projektdateien auf GitHub strukturiert, ältere Stände archiviert und die Lizenzhinweise zusammengeführt.
 
-Aktham Taoufik Saadi:
+### Aktham Taoufik Saadi:
 - Anforderungsliste erstellt
 - Funktionsstrucktur erstellt
-- Erster Entwurf von dem griff Erstellt
+- Erster Entwurf von dem griff 
 - Zweiter Entwurf Ergonomischer und mit neuem Design
 - Anforderungsliste und Funktionsstruktur auf Englisch übersetzt
 
