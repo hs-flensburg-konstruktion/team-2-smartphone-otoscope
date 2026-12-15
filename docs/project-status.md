@@ -48,18 +48,22 @@ Der Funktionstest gibt noch keinen Aufschluss über die Lebensdauer des Kabels. 
 - Das 3MF-Druckprojekt, die Druckanleitung mit Slicer-Bildern, die Stückliste und die Montageanleitung mit Video erstellt.
 - Die Projektdateien auf GitHub strukturiert, ältere Stände archiviert und die Lizenzhinweise zusammengeführt.
 
-### Aktham Taoufik Saadi
-
-- Anforderungsliste und Funktionsstruktur erstellt und ins Englische übersetzt.
-- Zwei Griffentwürfe entwickelt und beim zweiten Entwurf die Ergonomie überarbeitet.
+Aktham Taoufik Saadi:
+- Anforderungsliste erstellt
+- Funktionsstrucktur erstellt
+- Erster Entwurf von dem griff Erstellt
+- Zweiter Entwurf Ergonomischer und mit neuem Design
+- Anforderungsliste und Funktionsstruktur auf Englisch übersetzt
 
 ### Paul Wilde ([PaulderPaul](https://github.com/PaulderPaul))
-
-- [CAD-Prototypen](../archive/source_files/versions_by_PaulderPaul) für Handyhalterung, Griff und Kabelhalterung entwickelt.
-- Die [Handyhalterung](../source_files/phone_holder/) angepasst und an der Ideenfindung mitgewirkt.
-- Erste Version des Lizenztextes geschrieben
-- An GitHub-Struktur mitgearbeitet
-- Archive [source_files](../archive/source_files/) sortiert und aufgeräumt
+* Prototyping/CAD modelling ([Modelle](../archive/source_files/versions_by_PaulderPaul))
+  * Handyhalterung Prototyp
+  * Prototyp für Griff und Kabelhalterung
+* [Phone Holder](../source_files/phone_holder/) Anpassung
+* Ideenfindung
+* An Allgemeiner GitHub-Struktur mitgearbeitet
+* Archive [source_files](../archive/source_files/) sortiert und aufgeräumt
+* Erste Version vom [License text](../README.md) geschriben
 
 ## Frühere Konzepte und Beschaffung
 
