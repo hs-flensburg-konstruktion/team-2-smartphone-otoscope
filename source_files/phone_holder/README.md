@@ -14,4 +14,4 @@ The clamp base, sliding jaw and adjustment knob in SC, STEP and STL are Team 2�
 
 ## Fit check · 15 December 2026
 
-The revised clamp base has updated slide tolerances. With the phone holder raised by 0.10 mm in the assembly, SolidCraft still reports 0.69 mm³ of overlap between the base and the cable spool. Check the sliding fit on printed parts before relying on this revision.
+The revised slide passed the CAD interference check with all five joints intact. At the midsection, the vertical gaps at the upper and lower angled faces are approximately 0.134 mm and 0.099 mm respectively. Printed fit remains to be verified.
