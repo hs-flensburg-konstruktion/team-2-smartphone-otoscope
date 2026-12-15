@@ -53,7 +53,7 @@ Der Funktionstest gibt noch keinen Aufschluss über die Lebensdauer des Kabels. 
 - Anforderungsliste und Funktionsstruktur erstellt und ins Englische übersetzt.
 - Zwei Griffentwürfe entwickelt und beim zweiten Entwurf die Ergonomie überarbeitet.
 
-### Paul Wilde
+### Paul Wilde ([PaulderPaul](https://github.com/PaulderPaul))
 
 - [CAD-Prototypen](../archive/source_files/versions_by_PaulderPaul) für Handyhalterung, Griff und Kabelhalterung entwickelt.
 - Die [Handyhalterung](../source_files/phone_holder/) angepasst und an der Ideenfindung mitgewirkt.
