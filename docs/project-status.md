@@ -57,7 +57,8 @@ Der Funktionstest gibt noch keinen Aufschluss über die Lebensdauer des Kabels. 
 
 - [CAD-Prototypen](../archive/source_files/versions_by_PaulderPaul) für Handyhalterung, Griff und Kabelhalterung entwickelt.
 - Die [Handyhalterung](../source_files/phone_holder/) angepasst und an der Ideenfindung mitgewirkt.
-- Lizenztext geschrieben und GitHub-Struktur mitbearbeitet.
+- Erste Version des Lizenztextes geschrieben
+- An GitHub-Struktur mitgearbeitet
 - Archive [source_files](../archive/source_files/) sortiert und aufgeräumt
 
 ## Frühere Konzepte und Beschaffung
